@@ -1,0 +1,12 @@
+[
+  {"question": "What are your working hours?", "answer": "We work Monday to Friday, 9 AM to 6 PM."},
+  {"question": "How can I contact support?", "answer": "You can reach our support team at support@company.com or call +1-800-555-0199."},
+  {"question": "What is your return policy?", "answer": "We offer a 30-day return policy for all unused products in original packaging."},
+  {"question": "How long does shipping take?", "answer": "Standard shipping takes 3-5 business days. Express delivery is available in 1-2 days."},
+  {"question": "Do you offer discounts?", "answer": "Yes, we offer seasonal discounts and loyalty rewards for returning customers."},
+  {"question": "How do I track my order?", "answer": "You can track your order using the tracking number sent to your email after purchase."},
+  {"question": "Can I change my order after placing it?", "answer": "Orders can be modified within 1 hour of placement. Contact support immediately if changes are needed."},
+  {"question": "Do you ship internationally?", "answer": "Yes, we ship to over 50 countries. International shipping takes 7-14 business days."},
+  {"question": "What payment methods do you accept?", "answer": "We accept Visa, MasterCard, PayPal, and bank transfers."},
+  {"question": "How do I reset my password?", "answer": "Click 'Forgot Password' on the login page and follow the instructions sent to your email."}
+]

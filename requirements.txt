@@ -1,0 +1,8 @@
+scikit-learn==1.5.2
+gensim==4.3.3
+spacy==3.8.3
+en-core-web-sm==3.8.0
+uk-core-news-sm==3.8.0
+textblob==0.18.0
+numpy==2.2.5
+matplotlib==3.9.4
